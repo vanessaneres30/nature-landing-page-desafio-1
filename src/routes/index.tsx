@@ -79,7 +79,7 @@ function Index() {
           <p><strong>WhatsApp:</strong> (81) 90000-0000</p>
         </div>
         <div className="border-t border-brand-foreground/20 pt-4 text-sm opacity-80">
-          <p>&copy; 2026 Naturê Consultoria. Desenvolvido para o Desafio Kodie Academy.</p>
+          <p>Desenvolvido para o Desafio 1 Kodie Academy. Aluna: Vanessa Neres</p>
         </div>
       </footer>
     </div>
