@@ -1,4 +1,11 @@
 import { createFileRoute } from "@tanstack/react-router";
+import imgCuidados from "@/assets/cuidados.jpg.asset.json";
+import imgPerfumaria from "@/assets/perfumaria.jpg.asset.json";
+import imgMaquiagem from "@/assets/maquiagem.jpg.asset.json";
+import imgGaleria1 from "@/assets/galeria1.jpg.asset.json";
+import imgGaleria2 from "@/assets/galeria2.jpg.asset.json";
+import imgGaleria3 from "@/assets/galeria3.jpg.asset.json";
+import imgGaleria4 from "@/assets/galeria4.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -15,15 +22,15 @@ export const Route = createFileRoute("/")({
 });
 
 const linhas = [
-  { img: "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400&q=80", alt: "Frascos de cosméticos de cuidados diários", t: "Cuidados Diários", d: "Hidratação e nutrição para a sua pele todos os dias, com fragrâncias inesquecíveis." },
-  { img: "https://images.unsplash.com/photo-1594035910387-fea47794261f?w=400&q=80", alt: "Vidro de perfume elegante", t: "Perfumaria", d: "As melhores essências para marcar a sua presença por onde passar." },
-  { img: "https://images.unsplash.com/photo-1512496115841-cad0aaf90443?w=400&q=80", alt: "Pincéis e paletas de maquiagem", t: "Maquiagem", d: "Cores e texturas incríveis para realçar a sua beleza natural." },
+  { img: imgCuidados.url, alt: "Frascos de cosméticos de cuidados diários", t: "Cuidados Diários", d: "Hidratação e nutrição para a sua pele todos os dias, com fragrâncias inesquecíveis." },
+  { img: imgPerfumaria.url, alt: "Vidro de perfume elegante", t: "Perfumaria", d: "As melhores essências para marcar a sua presença por onde passar." },
+  { img: imgMaquiagem.url, alt: "Pincéis e paletas de maquiagem", t: "Maquiagem", d: "Cores e texturas incríveis para realçar a sua beleza natural." },
 ];
 const galeria = [
-  ["https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=300&q=80", "Mulher sorrindo aplicando creme no rosto"],
-  ["https://images.unsplash.com/photo-1615397323282-31086dd3b2b4?w=300&q=80", "Textura de creme hidratante"],
-  ["https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=300&q=80", "Kit de cosméticos organizado"],
-  ["https://images.unsplash.com/photo-1571781526291-c477ebef0124?w=300&q=80", "Detalhe de um batom vermelho"],
+  [imgGaleria1.url, "Produtos de cuidado da pele em um banheiro"],
+  [imgGaleria2.url, "Textura de creme hidratante"],
+  [imgGaleria3.url, "Mãos com esmalte rosa segurando um frasco"],
+  [imgGaleria4.url, "Detalhe de um batom vermelho"],
 ];
 const nav = [["#sobre", "Sobre"], ["#produtos", "Produtos"], ["#galeria", "Galeria"], ["#contato", "Contato"]];
 
