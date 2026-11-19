@@ -75,8 +75,8 @@ function Index() {
         <div className="mb-6 space-y-1">
           <h3 className="mb-2 text-2xl font-bold text-peach">Fale com a Naturê</h3>
           <p>Pronta para agendar sua reposição inteligente?</p>
-          <p><strong>Email:</strong> contato@nature.exemplo.com</p>
-          <p><strong>WhatsApp:</strong> (81) 90000-0000</p>
+          <p><strong>Email:</strong> contato@nature.vanessaneres.com</p>
+          <p><strong>WhatsApp:</strong> (81) 98171-9472</p>
         </div>
         <div className="border-t border-brand-foreground/20 pt-4 text-sm opacity-80">
           <p>Desenvolvido para o Desafio 1 Kodie Academy. Aluna: Vanessa Neres</p>
