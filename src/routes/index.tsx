@@ -23,9 +23,9 @@ export const Route = createFileRoute("/")({
 });
 
 const linhas = [
-  { img: imgCuidados.url, alt: "Frascos de cosméticos de cuidados diários", t: "Cuidados Diários", d: "Hidratação e nutrição para a sua pele todos os dias, com fragrâncias inesquecíveis." },
-  { img: imgPerfumaria.url, alt: "Vidro de perfume elegante", t: "Perfumaria", d: "As melhores essências para marcar a sua presença por onde passar." },
-  { img: imgMaquiagem.url, alt: "Pincéis e paletas de maquiagem", t: "Maquiagem", d: "Cores e texturas incríveis para realçar a sua beleza natural." },
+  { img: imgCuidados.url, alt: "Frascos de cosméticos de cuidados diários", t: "Cuidados diários", d: "Hidratação e nutrição diárias para a sua pele, com fragrâncias marcantes." },
+  { img: imgPerfumaria.url, alt: "Vidro de perfume elegante", t: "Perfumaria", d: "Essências selecionadas para marcar a sua presença por onde passar." },
+  { img: imgMaquiagem.url, alt: "Pincéis e paletas de maquiagem", t: "Maquiagem", d: "Cores e texturas que realçam a sua beleza natural." },
 ];
 const galeria = [
   [imgGaleria1.url, "Produtos de cuidado da pele em um banheiro"],
@@ -53,15 +53,15 @@ function Index() {
         <section className="hero-bg relative isolate overflow-hidden px-4 py-16 text-center text-brand-foreground md:py-24" aria-labelledby="titulo-principal">
           <img src={imgCuidados.url} alt="" className="hero-photo" fetchPriority="high" />
           <h2 id="titulo-principal" className="mb-4 text-3xl font-bold md:text-4xl">Beleza e cuidado na palma da sua mão</h2>
-          <p className="mx-auto mb-8 max-w-[600px] text-lg md:text-xl">Consultoria personalizada e reposição inteligente dos seus cosméticos favoritos. Nunca mais fique sem o seu produto essencial.</p>
+          <p className="mx-auto mb-8 max-w-[600px] text-lg md:text-xl">Consultoria personalizada e reposição inteligente dos seus cosméticos favoritos. Nunca mais fique sem os seus produtos essenciais.</p>
           <Button asChild size="lg" className="h-auto whitespace-normal rounded-lg bg-peach px-8 py-3 text-lg font-bold text-foreground hover:bg-peach-hover"><a href="#contato">Quero uma consultoria</a></Button>
         </section>
         <section id="sobre" className="px-[5%] py-16 text-center">
           <h2 className="mb-8 text-3xl font-bold text-brand">Sobre o projeto Naturê</h2>
-          <p className="mx-auto max-w-[800px] text-lg">A Naturê nasceu para transformar a forma como você repõe seus itens de beleza. Por meio de um acompanhamento próximo e personalizado, ajudamos você a manter à mão os produtos de cuidados diários, perfumaria e maquiagem que mais ama, com a comodidade de um atendimento via WhatsApp.</p>
+          <p className="mx-auto max-w-[800px] text-lg">A Naturê nasceu para transformar a forma como você repõe seus itens de beleza. Por meio de um acompanhamento próximo e personalizado, ajudamos você a manter à mão os produtos de cuidados diários, perfumaria e maquiagem que mais ama, com a comodidade do atendimento pelo WhatsApp.</p>
         </section>
         <section id="produtos" className="px-[5%] py-16 text-center">
-          <h2 className="mb-8 text-3xl font-bold text-brand">Nossas Linhas</h2>
+          <h2 className="mb-8 text-3xl font-bold text-brand">Nossas linhas</h2>
           <div className="flex flex-wrap justify-center gap-8">
             {linhas.map((c) => (
               <article key={c.t} className="w-full max-w-[300px] overflow-hidden rounded-lg bg-card text-left shadow-card transition-transform motion-safe:hover:-translate-y-1">
@@ -73,7 +73,7 @@ function Index() {
           </div>
         </section>
         <section id="galeria" className="px-[5%] py-16 text-center">
-          <h2 className="mb-8 text-3xl font-bold text-brand">Galeria de Inspirações</h2>
+          <h2 className="mb-8 text-3xl font-bold text-brand">Galeria de inspirações</h2>
           <div className="mx-auto grid max-w-[1000px] grid-cols-[repeat(auto-fit,minmax(min(100%,200px),1fr))] gap-4">
             {galeria.map(([s, a]) => (
               <img key={s} src={s} alt={a} className="h-[200px] w-full rounded-lg object-cover" loading="lazy" />
@@ -91,7 +91,7 @@ function Index() {
           </address>
         </div>
         <div className="border-t border-brand-foreground/20 pt-4 text-sm opacity-80">
-          <p>Desenvolvido para o Desafio 1 Kodie Academy. Aluna: Vanessa Neres</p>
+          <p>Desenvolvido para o Desafio 1 da Kodie Academy. Aluna: Vanessa Neres</p>
         </div>
       </footer>
     </div>
