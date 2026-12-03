@@ -84,7 +84,7 @@
   --peach: oklch(0.79 0.1 55);
   --peach-hover: oklch(0.72 0.105 52);
   --shadow-card: 0 4px 8px oklch(0 0 0 / 0.1);
-  --hero-overlay: linear-gradient(oklch(0.405 0.04 196 / 0.8), oklch(0.405 0.04 196 / 0.8));
+  --hero-scrim: oklch(0.25 0.025 196 / 0.75);
   --background: oklch(0.975 0.008 85);
   --foreground: oklch(0.32 0 0);
   --card: oklch(1 0 0);
@@ -167,8 +167,41 @@
 
 html { scroll-behavior: smooth; }
 .hero-bg {
-  background-image: var(--hero-overlay), url("https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?q=80&w=1200");
-  background-size: cover;
-  background-position: center;
+  background-color: var(--brand);
+}
+.hero-photo {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hero-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--hero-scrim);
+}
+.skip-link {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  z-index: 50;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-md);
+  background: var(--card);
+  color: var(--brand);
+  transform: translateY(-200%);
+}
+.skip-link:focus { transform: translateY(0); }
+a:focus-visible {
+  outline: 3px solid var(--peach);
+  outline-offset: 4px;
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
 }
 .shadow-card { box-shadow: var(--shadow-card); }

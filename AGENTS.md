@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project structure
+
+- Keep the TanStack application as the Lovable preview and the coursework HTML/CSS source in `public/desafio-1/`; the course forbids JavaScript, so the application build is not the submission artifact.
+- Export coursework with local media and its own README; CDN URLs in the preview source must be replaced with local paths in the downloadable submission to avoid hosting dependencies.
+- Keep coursework verification and publication limitations in `docs/`; never describe unverified GitHub Pages URLs or remote commits as completed.
