@@ -86,7 +86,7 @@ function Index() {
           <h2 className="mb-2 text-2xl font-bold text-peach">Fale com a Naturê</h2>
           <p>Vamos agendar sua reposição inteligente?</p>
           <address className="break-words not-italic">
-            <p><strong>E-mail:</strong> <a className="underline underline-offset-4" href="mailto:contato@nature.vanessaneres.com">contato@nature.vanessaneres.com</a></p>
+            <p><strong>E-mail:</strong> <a className="underline underline-offset-4" href="mailto:profissionalvanessaneres@gmail.com">profissionalvanessaneres@gmail.com</a></p>
             <p><strong>WhatsApp:</strong> <a className="underline underline-offset-4" href="https://wa.me/5581981719472" target="_blank" rel="noopener noreferrer" aria-label="Conversar com a Naturê pelo WhatsApp (abre em nova aba)">(81) 98171-9472</a></p>
           </address>
         </div>
