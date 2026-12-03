@@ -1,12 +1,12 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
-import imgCuidados from "@/assets/cuidados.jpg.asset.json";
-import imgPerfumaria from "@/assets/perfumaria.jpg.asset.json";
-import imgMaquiagem from "@/assets/maquiagem.jpg.asset.json";
-import imgGaleria1 from "@/assets/galeria1.jpg.asset.json";
-import imgGaleria2 from "@/assets/galeria2.jpg.asset.json";
-import imgGaleria3 from "@/assets/galeria3.jpg.asset.json";
-import imgGaleria4 from "@/assets/galeria4.jpg.asset.json";
+import imgCuidados from "@/assets/cuidados.webp.asset.json";
+import imgPerfumaria from "@/assets/perfumaria.webp.asset.json";
+import imgMaquiagem from "@/assets/maquiagem.webp.asset.json";
+import imgGaleria1 from "@/assets/galeria1.webp.asset.json";
+import imgGaleria2 from "@/assets/galeria2.webp.asset.json";
+import imgGaleria3 from "@/assets/galeria3.webp.asset.json";
+import imgGaleria4 from "@/assets/galeria4.webp.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({

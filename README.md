@@ -37,7 +37,7 @@ Não envie o build da aplicação Lovable como se fosse HTML/CSS puro. O pacote 
 │   ├── style.css                # Estilos externos
 │   └── README.md                # Documentação para o repositório do curso
 ├── src/
-│   ├── assets/                  # Referências às imagens hospedadas
+│   ├── assets/                  # Referências às imagens .webp hospedadas
 │   ├── components/ui/           # Componentes da prévia
 │   ├── routes/                  # Páginas e layout da prévia
 │   ├── styles.css               # Tokens e estilos da prévia
