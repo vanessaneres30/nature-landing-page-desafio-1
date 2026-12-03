@@ -28,13 +28,13 @@ Esta entrega não contém JavaScript, CSS inline, elementos `<style>`, framework
 ├── index.html
 ├── style.css
 ├── img/
-│   ├── cuidados.jpg   # Também utilizada como fotografia de capa
-│   ├── perfumaria.jpg
-│   ├── maquiagem.jpg
-│   ├── galeria1.jpg
-│   ├── galeria2.jpg
-│   ├── galeria3.jpg
-│   └── galeria4.jpg
+│   ├── cuidados.webp   # Também utilizada como fotografia de capa
+│   ├── perfumaria.webp
+│   ├── maquiagem.webp
+│   ├── galeria1.webp
+│   ├── galeria2.webp
+│   ├── galeria3.webp
+│   └── galeria4.webp
 ├── docs/
 │   └── verificacao-desafio-1.md
 └── README.md
@@ -81,7 +81,6 @@ Os três commits no repositório remoto não foram verificados nesta revisão.
 
 ## Uso consciente de IA
 
-
 Prompts efetivamente registrados nesta conversa, sem atribuir à autora solicitações fictícias:
 
 | Prompt | Apoio da IA |
@@ -90,10 +89,11 @@ Prompts efetivamente registrados nesta conversa, sem atribuir à autora solicita
 | “Analise o texto anexo e veja se o site criado segue as orientações do mesmo. Corrija e ajuste o que estiver errado. Informe o que falta ser realizado.” | Comparação com o enunciado e preparação de uma versão HTML/CSS sem JavaScript. |
 | “Verifique se o site está de acordo com o que é solicitado no desafio” | Revisão de requisitos e correção de legibilidade. |
 | “Corrija o texto no final do site para: Desenvolvido para o Desafio 1 Kodie Academy. Aluna: Vanessa Neres” | Atualização da identificação acadêmica. |
-| “Corrija o e-mail para: contato@nature.vanessaneres.com” e “Corrija o WhatsApp para: (81) 98171-9472” | Atualização dos contatos. |
+| Solicitação de atualização dos contatos (resumo do registro histórico). | Correção do e-mail e do WhatsApp. |
 | “Carregue as imagens que estão faltando no site” | Recuperação de fotografias e geração de três substitutas para imagens indisponíveis. |
 | “Informe se o arquivo Readme deste projeto está adequado ou se precisa ser atualizado. Se precisar, coloque aqui a versão atual para que eu possa copiar e colar.” | Revisão da documentação e do registro de uso de IA. |
 | “reescreva o README adequando ele ao que o desafio 1 solicita. faça tambem os ajustes necessários aos projeto e docomentaçoes. utilize termos mais tecnicos e deixe o projeto mais organizado e profissional. corrija falhas, bugs, erros, erros ortográficos e de concordancia.” | Organização desta revisão, correções de acessibilidade e atualização da documentação técnica. |
+| Solicitação de verificar e corrigir os arquivos anexados (resumo da revisão atual). | Correção dos caminhos das imagens e do contato, ajustes de acessibilidade e testes locais. |
 
 As fotografias de maquiagem, textura de creme e batom foram geradas com IA em uma etapa anterior; as demais vieram da seleção anterior de imagens externas. Não há registro completo de autoria/licenças das fotografias externas: isso precisa ser conferido antes de reutilização comercial. Os comandos internos de geração de imagens não são apresentados como prompts escritos pela aluna.
 
@@ -109,7 +109,7 @@ O prazo do enunciado foi **11 de setembro de 2026, às 23h59**. Confirme com a i
 
 **Vanessa Neres** — Desafio 1, Kodie Academy.
 
-- E-mail: [contato@nature.vanessaneres.com](mailto:contato@nature.vanessaneres.com)
+- E-mail: [profissionalvanessaneres@gmail.com](mailto:profissionalvanessaneres@gmail.com)
 - WhatsApp: [(81) 98171-9472](https://wa.me/5581981719472)
 
 Não foi atribuída uma licença de software nesta revisão.

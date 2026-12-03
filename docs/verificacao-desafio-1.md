@@ -2,7 +2,7 @@
 
 ## Escopo
 
-Revisão baseada no enunciado anexado, em 3 de dezembro de 2026. O objeto de entrega é a página **estática**, não a aplicação React da prévia Lovable. Os testes locais não comprovam publicação no GitHub Pages, qualidade da apresentação ou domínio do código pela autora.
+Revisão em 3 de dezembro de 2026, baseada nos arquivos estáticos anexados e nos critérios registrados na matriz anterior. O objeto de entrega é a página **estática**, não a aplicação React da prévia Lovable. Os testes locais não comprovam publicação no GitHub Pages, qualidade da apresentação ou domínio do código pela autora.
 
 | Critério do enunciado | Peso | Implementação / evidência |
 | --- | --- | --- |
@@ -11,7 +11,7 @@ Revisão baseada no enunciado anexado, em 3 de dezembro de 2026. O objeto de ent
 | Responsividade | 1,5 | Cards limitados ao contêiner, navegação com quebra de linha e galeria adaptável. Validação visual registrada após os testes. |
 | Acessibilidade | 1,5 | Idioma declarado, hierarquia h1/h2/h3, alt descritivo, foco visível e link para pular ao conteúdo. Não equivale a auditoria WCAG completa. |
 | Git e GitHub | 1,0 | Repositório informado registrado no README; histórico remoto e requisito de três commits ainda não confirmados. |
-| GitHub Pages | 1,0 | URL prevista retornou HTTP 404 na consulta pública desta revisão. Publicação pendente de confirmação. |
+| GitHub Pages | 1,0 | URL prevista retornou HTTP 404 na consulta pública registrada na documentação anterior. Publicação pendente de confirmação. |
 | Uso consciente de IA | 0,5 | Prompts reais da conversa, contribuição da IA e limites documentados. |
 | Pitch / apresentação inicial | 0,5 | Responsabilidade da autora; não verificado. |
 
@@ -27,27 +27,30 @@ Revisão baseada no enunciado anexado, em 3 de dezembro de 2026. O objeto de ent
 - Remoção de links genéricos de Instagram e Facebook: não são perfis da Naturê e não são necessários para cumprir o enunciado.
 - URLs e situação da publicação registradas sem afirmar conclusão não verificada.
 
+## Correções nos arquivos anexados
+
+- O HTML referenciava arquivos JPG, enquanto as sete imagens fornecidas estavam em WebP. As imagens foram organizadas em `img/` e todas as oito referências foram ajustadas, incluindo a capa.
+- O e-mail visível, o endereço `mailto:` e a documentação passaram a usar profissionalvanessaneres@gmail.com.
+- O título principal da página passou a ser o `h1`. Os textos alternativos foram ajustados às imagens e os atributos de dimensão passaram a refletir os arquivos.
+- O link de salto permanece oculto até receber foco. Os links ganharam indicador de foco em duas cores.
+- O caminho relativo para esta matriz foi preservado, com o arquivo instalado em `docs/`.
+
 ## Pendências externas
 
-1. Confirmar acesso ao repositório informado; a API pública retornou 404, sem esclarecer se ele é privado.
+1. Confirmar acesso ao repositório informado; a consulta pública anterior registrou 404, sem esclarecer se ele é privado.
 2. Enviar o pacote estático e verificar pelo menos três commits significativos.
 3. Ativar GitHub Pages e testar o site publicado.
 4. Enviar os dois links na plataforma e realizar a apresentação.
 5. Confirmar autoria/licença das imagens externas e a disponibilidade da atividade: o prazo do anexo foi 11/09/2026 às 23h59.
 
-## Resultado da validação local
-
-Validação em Chromium, em 3 de dezembro de 2026, para a prévia Lovable, a fonte estática servida localmente e o pacote aberto diretamente por `file://`:
+## Resultado da verificação desta versão
 
 | Verificação | Resultado |
 | --- | --- |
-| Larguras 320, 768 e 1280 px | Nove combinações de versão/tela sem rolagem horizontal. |
-| Imagens | Oito elementos de imagem carregados em cada combinação: sete fotos distintas, com a foto de cuidados reutilizada como capa. |
-| Fluxo principal | Link de salto por teclado → navegação Produtos → CTA para Contato, com destinos confirmados. |
-| Contatos | Links `mailto:contato@nature.vanessaneres.com` e `https://wa.me/5581981719472` presentes. Não foi enviada mensagem nem confirmada a existência da caixa de e-mail. |
-| Movimento reduzido | `scroll-behavior: auto` confirmado com a preferência ativada. |
-| Erros de execução | Nenhum erro JavaScript de página observado na prévia durante o fluxo. |
-| Inspeção visual | Capturas de cabeçalho, apresentação, produtos, galeria e contato revisadas em todas as nove combinações; sem sobreposição ou recorte incoerente observado. |
-| Teste existente | `bunx vitest run src/test/app-routing.test.tsx --maxWorkers=2`: um teste aprovado. |
+| HTML e CSS | Um `h1`, três cards, quatro imagens na galeria, IDs únicos, folha de estilos externa e ausência de scripts, manipuladores de eventos e CSS inline. |
+| Imagens e caminhos locais | As oito referências apontam para sete arquivos WebP válidos, com dimensões conferidas. A capa reutiliza uma imagem do pacote. |
+| Navegação e contatos | Todos os destinos internos existem. O e-mail visível corresponde ao `mailto:` e o WhatsApp aponta para o número informado. |
+| Documentação | O README descreve os arquivos presentes e aponta para esta matriz. |
+| Responsividade e acessibilidade | Flexbox, Grid, media queries, foco visível e movimento reduzido foram conferidos no código. A execução do Chromium local ficou indisponível nesta revisão, portanto a inspeção visual e os testes interativos desta versão continuam pendentes. |
 
-As verificações não constituem aprovação acadêmica. Não foram testados todos os navegadores, leitores de tela, entrega de e-mail, envio de WhatsApp ou o site remoto, que ainda retorna HTTP 404.
+A verificação dos contatos se limita aos endereços dos links. A prévia Lovable, a implantação e o histórico remoto ficaram fora desta verificação dos anexos.

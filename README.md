@@ -82,7 +82,7 @@ Prompts efetivamente registrados nesta conversa, sem atribuir à autora solicita
 | “Analise o texto anexo e veja se o site criado segue as orientações do mesmo. Corrija e ajuste o que estiver errado. Informe o que falta ser realizado.” | Comparação com o enunciado e preparação de uma versão HTML/CSS sem JavaScript. |
 | “Verifique se o site está de acordo com o que é solicitado no desafio” | Revisão de requisitos e correção de legibilidade. |
 | “Corrija o texto no final do site para: Desenvolvido para o Desafio 1 Kodie Academy. Aluna: Vanessa Neres” | Atualização da identificação acadêmica. |
-| “Corrija o e-mail para: contato@nature.vanessaneres.com” e “Corrija o WhatsApp para: (81) 98171-9472” | Atualização dos contatos. |
+| “Corrija o e-mail para: profissionalvanessaneres@gmail.com” e “Corrija o WhatsApp para: (81) 98171-9472” | Atualização dos contatos. |
 | “Carregue as imagens que estão faltando no site” | Recuperação de fotografias e geração de três substitutas para imagens indisponíveis. |
 | “Informe se o arquivo Readme deste projeto está adequado ou se precisa ser atualizado. Se precisar, coloque aqui a versão atual para que eu possa copiar e colar.” | Revisão da documentação e do registro de uso de IA. |
 | “reescreva o README adequando ele ao que o desafio 1 solicita. faça tambem os ajustes necessários aos projeto e docomentaçoes. utilize termos mais tecnicos e deixe o projeto mais organizado e profissional. corrija falhas, bugs, erros, erros ortográficos e de concordancia.” | Organização desta revisão, correções de acessibilidade e atualização da documentação técnica. |
@@ -93,7 +93,7 @@ A IA oferece apoio, mas não substitui a compreensão do código. A autora deve 
 
 ## Validação e pendências
 
-Consulte [a matriz de verificação](docs/verificacao-desafio-1.md) para o escopo validado e as limitações. Não se declara conformidade integral com WCAG nem nota garantida.
+Consulte [a matriz de verificação](docs/verificacao-desafio-1.md). A versão estática corrigida (imagens `.webp` em `img/`) está em `docs/` e em `public/desafio-1/`; para o GitHub Pages, use **main** / **/docs** para o escopo validado e as limitações. Não se declara conformidade integral com WCAG nem nota garantida.
 
 Para concluir a entrega acadêmica:
 
@@ -109,7 +109,7 @@ O prazo indicado no anexo era **11 de setembro de 2026, às 23h59**; confirme co
 
 **Vanessa Neres** — Desafio 1, Kodie Academy.
 
-- E-mail: [contato@nature.vanessaneres.com](mailto:contato@nature.vanessaneres.com)
+- E-mail: [profissionalvanessaneres@gmail.com](mailto:profissionalvanessaneres@gmail.com)
 - WhatsApp: [(81) 98171-9472](https://wa.me/5581981719472)
 
 Não foi atribuída uma licença de software ao projeto nesta revisão.
